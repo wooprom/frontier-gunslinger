@@ -91,3 +91,10 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+-----------------------------------------------------------
+The files l_*.woff2 in this folder are subsets of the following fonts, all licensed under the same SIL Open Font License, Version 1.1:
+Nunito (The Nunito Project Authors), Noto Sans, Noto Sans JP, Noto Sans SC, Noto Sans TC, Noto Sans Thai (The Noto Project Authors),
+M PLUS Rounded 1c (The M+ FONTS Project Authors), Chiron GoRound TC (The Chiron GoRound Project Authors), Mali (The Mali Project Authors).
+Sources: https://github.com/google/fonts/tree/main/ofl
